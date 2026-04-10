@@ -1,22 +1,43 @@
 const questions = [
-    { id: 1, text: "我觉得工作不仅是赚钱，更是一种自我叙事。", dimension: "founder" },
-    { id: 2, text: "我经常认真想过：这个点子是不是能做成产品，甚至做成公司。", dimension: "founder" },
-    { id: 3, text: "我对代码质量、结构和细节有点控制欲。", dimension: "engineer" },
-    { id: 4, text: "我相信大多数问题，最终都可以靠对齐、沟通和开会解决。", dimension: "pm" },
-    { id: 5, text: "我刷房产网站的频率，高于一个正常人应有的水平。", dimension: "house" },
-    { id: 6, text: "股票、RSU、币价之类的波动，会真实影响我的心情。", dimension: "trader" },
-    { id: 7, text: "比起事业，我内心更想要一个稳定舒服的关系和生活。", dimension: "partner" },
-    { id: 8, text: "如果可以，我希望尽量少去办公室，长期 remote 最好。", dimension: "remote" },
-    { id: 9, text: "公司福利、免费午饭、报销额度这些，我会认真算值不值。", dimension: "frugal" },
-    { id: 10, text: "我经常想：要不要换工作、换赛道、换个人生。", dimension: "burnout" },
-    { id: 11, text: "创业失败在我看来，也不过是一次更贵的学习。", dimension: "founder" },
-    { id: 12, text: "比起社交，我更愿意一个人把技能练到更强。", dimension: "engineer" },
-    { id: 13, text: "我有时候会觉得，真正做事的人不如会讲故事的人混得好。", dimension: "pm" },
-    { id: 14, text: "稳定收入本身，就能给我很强的安全感。", dimension: "corp" },
-    { id: 15, text: "我会为了性价比、coupon 或薅羊毛专门花时间。", dimension: "frugal" },
-    { id: 16, text: "我有能力让自己看起来很忙，即使实际上没那么忙。", dimension: "remote" },
-    { id: 17, text: "我偶尔会在工位上产生一种很具体的虚无感。", dimension: "burnout" },
-    { id: 18, text: "如果明天财富自由，我后天大概率就不会再打工了。", dimension: "burnout" }
+    // founder
+    { id: 1, text: "我经常会认真想：这个想法有没有可能做成产品，甚至做成公司。", dimension: "founder" },
+    { id: 2, text: "相比稳定，我其实更容易被“自己做点大的”这件事打动。", dimension: "founder" },
+  
+    // engineer
+    { id: 3, text: "我对代码质量、结构和命名细节有点不必要的执着。", dimension: "engineer" },
+    { id: 4, text: "比起讲故事，我更相信把东西真的做对。", dimension: "engineer" },
+  
+    // corp
+    { id: 5, text: "稳定收入、成熟流程和明确边界，会让我很有安全感。", dimension: "corp" },
+    { id: 6, text: "只要钱到位、节奏可控，我可以在一个大公司待很久。", dimension: "corp" },
+  
+    // pm
+    { id: 7, text: "我相信大多数问题，最终都可以靠沟通、对齐和会议推进解决。", dimension: "pm" },
+    { id: 8, text: "我经常会下意识把很多事情整理成优先级、路径和 roadmap。", dimension: "pm" },
+  
+    // house
+    { id: 9, text: "我刷房产网站的频率，高于一个正常人应有的水平。", dimension: "house" },
+    { id: 10, text: "学区、利率、首付和通勤，这些词对我有一种奇怪的吸引力。", dimension: "house" },
+  
+    // trader
+    { id: 11, text: "股票、RSU、基金或币价的波动，会真实影响我的心情。", dimension: "trader" },
+    { id: 12, text: "我偶尔会觉得，工作只是现金流，真正刺激的是看资产曲线。", dimension: "trader" },
+  
+    // partner
+    { id: 13, text: "比起职业光环，我其实更想要一个稳定、舒服、能一起过日子的生活。", dimension: "partner" },
+    { id: 14, text: "我愿意为了关系和家庭安排，主动调整工作节奏或职业选择。", dimension: "partner" },
+  
+    // remote
+    { id: 15, text: "如果可以，我希望尽量少去办公室，长期 remote 最好。", dimension: "remote" },
+    { id: 16, text: "我已经掌握了让自己看起来很忙、同时尽量保留精力给自己的能力。", dimension: "remote" },
+  
+    // frugal
+    { id: 17, text: "公司福利、免费午饭、积分返现、coupon 这些，我会认真计算值不值。", dimension: "frugal" },
+    { id: 18, text: "在消费这件事上，我更在意性价比，而不是单纯图省事。", dimension: "frugal" },
+  
+    // burnout
+    { id: 19, text: "我经常想：要不要换工作、换赛道，甚至换一种活法。", dimension: "burnout" },
+    { id: 20, text: "我偶尔会在看起来一切正常的时候，突然对当前生活产生很具体的虚无感。", dimension: "burnout" }
   ];
   
   const results = {
